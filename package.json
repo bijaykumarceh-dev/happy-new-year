@@ -1,0 +1,19 @@
+{
+  "name": "new-year-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A cinematic New Year 2027 greeting website",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}
