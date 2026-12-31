@@ -15,6 +15,10 @@ npm start
 
 Open `http://localhost:3000`. During development, `npm run dev` restarts the server when files change.
 
+## Deploy on Vercel
+
+Import `bijaykumarceh-dev/happy-new-year` from GitHub and keep the project root as the Root Directory. Vercel detects the Express app from `server.js`; no build command or output directory is needed. Deploy from the Vercel dashboard. If Git integration is enabled, pushes to the configured production branch deploy automatically.
+
 ## Features
 
 - Click **LAUNCH FIREWORKS 🎆** for coordinated chrysanthemum, peony, ring, willow, star, and multicolor bursts with rocket trails, air resistance, gravity, glow, and fading sparks.

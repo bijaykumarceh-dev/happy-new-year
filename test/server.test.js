@@ -1,6 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { createApp } from "../server.js";
+import app, { createApp } from "../server.js";
+
+test("exports the Express app for Vercel", () => {
+  assert.equal(typeof app, "function");
+});
 
 async function withServer(handler) {
   const server = createApp().listen(0);
