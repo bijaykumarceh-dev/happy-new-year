@@ -81,7 +81,7 @@ document.querySelector("#share-whatsapp").addEventListener("click", () => {
   window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener,noreferrer");
 });
 
-const targetDate = new Date(2027, 0, 1, 0, 0, 0, 0).getTime();
+const targetDate = new Date(2028, 0, 1, 0, 0, 0, 0).getTime();
 function updateCountdown() {
   const remaining = Math.max(0, targetDate - Date.now());
   const days = Math.floor(remaining / 86400000);

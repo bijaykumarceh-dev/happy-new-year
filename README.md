@@ -1,4 +1,4 @@
-# Midnight Wishes — New Year 2027
+# Midnight Wishes — New Year 2028
 
 A responsive Midnight Gold New Year landing page with a live countdown, layered 3D gold year lettering, a colorful canvas fireworks show, optional browser-generated celebration audio, an editable personalized greeting card, WhatsApp sharing, and a personal portrait in the gallery. Midnight Dark is the site's only theme.
 

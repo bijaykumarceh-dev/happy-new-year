@@ -1,8 +1,8 @@
 {
-  "name": "new-year-2027",
-  "version": "1.0.0",
+  "name": "new-year-2028",
+  "version": "2.0.0",
   "private": true,
-  "description": "A cinematic New Year 2027 greeting website",
+  "description": "A cinematic New Year 2028 greeting website",
   "type": "module",
   "engines": {
     "node": ">=18"

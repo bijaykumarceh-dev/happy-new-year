@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#090b14">
-    <meta name="description" content="Welcome 2027 with a little midnight magic. Make and share a personal New Year wish.">
-    <title>Midnight Wishes — New Year 2027</title>
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="Welcome 2028 with a little midnight magic. Make and share a personal New Year wish.">
+    <title>Midnight Wishes — New Year 2028</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
   </head>
@@ -15,55 +15,58 @@
     <header class="topbar">
       <a class="brand" href="#home" aria-label="Midnight Wishes home"><span class="brand-mark">✦</span> MIDNIGHT <b>WISHES</b></a>
       <nav aria-label="Main navigation">
-        <a href="#moments">Moments</a>
-        <a href="#fireworks">Fireworks</a>
-        <a href="#create-wish">Create Wish</a>
+          <a href="#moments">Moments</a>
+          <a href="#fireworks">Fireworks</a>
+          <a class="nav-cta" href="#create-wish">Create wish <span>↗</span></a>
       </nav>
       <button class="icon-button music-toggle" type="button" aria-pressed="false" aria-label="Turn celebration sound on"><span aria-hidden="true">♫</span><span class="music-label">Sound off</span></button>
     </header>
 
     <main>
       <section class="hero" id="home">
+        <div class="hero-grid" aria-hidden="true"></div>
         <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
         <div class="hero-content">
-          <p class="eyebrow"><span class="eyebrow-line"></span> A NEW BEGINNING <span class="eyebrow-line"></span></p>
-          <h1>Make a wish.<br><span>Meet 2027.</span></h1>
-          <p class="hero-copy">A little more joy. A little more love.<br>And a whole new year to make it yours.</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE NEXT CHAPTER <span class="eyebrow-line"></span></p>
+          <p class="year-overline">WELCOME</p>
+          <h1>New Year<br><span>2028</span></h1>
+          <p class="hero-copy">Leave space for wonder. This is where your<br>next beautiful beginning starts.</p>
           <div class="hero-actions">
-            <a class="button button-gold" href="#create-wish">Create a special wish <span aria-hidden="true">↗</span></a>
-            <button class="button button-quiet launch-fireworks" type="button">Light up the sky <span aria-hidden="true">✧</span></button>
+            <a class="button button-gold" href="#create-wish">Make a wish <span aria-hidden="true">↗</span></a>
+            <button class="button button-quiet launch-fireworks" type="button"><span class="button-star">✦</span> Light the sky</button>
           </div>
-          <div class="countdown" aria-label="Countdown to January 1, 2027">
+          <div class="countdown" aria-label="Countdown to January 1, 2028">
             <div><strong id="days">000</strong><span>days</span></div><i>:</i>
             <div><strong id="hours">00</strong><span>hours</span></div><i>:</i>
             <div><strong id="minutes">00</strong><span>minutes</span></div><i>:</i>
             <div><strong id="seconds">00</strong><span>seconds</span></div>
           </div>
-          <p class="countdown-caption">UNTIL THE FIRST MOMENT OF 2027</p>
+          <p class="countdown-caption">UNTIL THE FIRST MOMENT OF 2028</p>
         </div>
-        <a class="scroll-cue" href="#moments"><span></span> SCROLL TO EXPLORE</a>
+        <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>12</span></div>
+        <a class="scroll-cue" href="#moments"><span></span> DISCOVER THE YEAR</a>
       </section>
 
       <section class="moments section-wrap" id="moments">
         <div class="section-heading">
-          <p class="eyebrow">HOLD ONTO THE MAGIC</p>
-          <h2>Here’s to <em>beautiful</em><br>little moments.</h2>
-          <p>May the year ahead be filled with the things that make your heart feel at home.</p>
+          <p class="eyebrow">01 — THE MOMENTS</p>
+          <h2>Keep the <em>good things</em><br>close to you.</h2>
+          <p>Joy is often found in the smallest moments. Make room for more of them.</p>
         </div>
         <div class="memory-grid">
           <article class="memory-card memory-photo">
             <figure class="portrait-frame">
-              <img src="images/newyear.png" alt="Warm-toned illustrated close-up portrait" width="1536" height="1024" loading="lazy" decoding="async">
-              <figcaption>2027 · NEW BEGINNINGS</figcaption>
+              <img src="images/newyear.png" alt="Warm-toned illustrated New Year portrait" width="1536" height="1024" loading="lazy" decoding="async">
+              <figcaption><span>01</span> NEW BEGINNINGS</figcaption>
             </figure>
-            <div class="memory-caption"><h3>A new year, a fresh start</h3><span>✧</span></div>
+            <div class="memory-caption"><h3>Step into something new</h3><span>✦</span></div>
           </article>
           <article class="memory-card memory-photo">
             <figure class="portrait-frame">
               <img src="images/profile.png" alt="A smiling man wearing glasses against a clear blue background" width="768" height="1024">
-              <figcaption>NEW YEAR · NEW BEGINNINGS</figcaption>
+              <figcaption><span>02</span> MAKE IT MEMORABLE</figcaption>
             </figure>
-            <div class="memory-caption"><h3>A bright year starts here</h3><span>✧</span></div>
+            <div class="memory-caption"><h3>Celebrate the people you love</h3><span>✦</span></div>
           </article>
         </div>
       </section>
@@ -71,18 +74,19 @@
       <section class="fireworks-section" id="fireworks">
         <div class="fireworks-glow"></div>
         <div class="fireworks-copy">
-          <p class="eyebrow">A SKY FULL OF PROMISE</p>
-          <h2>Let the year<br><em>begin with a sparkle.</em></h2>
-          <p>Bring the midnight sky to life with a celebration made just for you.</p>
+          <p class="eyebrow">02 — THE CELEBRATION</p>
+          <h2>Make some<br><em>midnight magic.</em></h2>
+          <p>Turn on the sound, take a breath, and launch a sky full of color.</p>
           <button class="button button-gold launch-fireworks" type="button">LAUNCH FIREWORKS 🎆</button>
         </div>
+        <div class="fireworks-number" aria-hidden="true">20<span>28</span></div>
       </section>
 
       <section class="wish-section section-wrap" id="create-wish">
         <div class="section-heading">
-          <p class="eyebrow">A NOTE FROM THE HEART</p>
-          <h2>Create a Special Wish <span class="heart">❤️</span></h2>
-          <p>Make someone's New Year special with a personal message.</p>
+          <p class="eyebrow">03 — A MESSAGE FOR YOU</p>
+          <h2>Say it from<br><em>the heart.</em></h2>
+          <p>Create a personal wish for someone who deserves to start the year with a smile.</p>
         </div>
         <div class="wish-layout">
           <form class="wish-form" id="wish-form">
@@ -107,7 +111,7 @@
             <div class="card-sparkle" aria-hidden="true">✧</div>
             <label class="sr-only" for="greeting-message">Edit your generated New Year greeting</label>
             <textarea id="greeting-message" maxlength="1200" aria-label="Edit your generated New Year greeting" placeholder="Your personal greeting will appear here…"></textarea>
-            <div class="card-footer"><span>NEW YEAR</span><strong>2027</strong><span>WITH LOVE &amp; LIGHT</span></div>
+            <div class="card-footer"><span>NEW YEAR</span><strong>2028</strong><span>WITH LOVE &amp; LIGHT</span></div>
           </article>
         </div>
         <div class="wish-actions" id="wish-actions" hidden>
@@ -122,8 +126,8 @@
 
     <footer class="footer">
       <a class="brand" href="#home"><span class="brand-mark">✦</span> MIDNIGHT <b>WISHES</b></a>
-      <p>May your 2027 be golden.</p>
-      <span class="footer-year">© 2027 · MADE FOR THE MOMENTS THAT MATTER</span>
+      <p>May your 2028 be golden.</p>
+      <span class="footer-year">© 2028 · MADE FOR THE MOMENTS THAT MATTER</span>
     </footer>
   </body>
 </html>

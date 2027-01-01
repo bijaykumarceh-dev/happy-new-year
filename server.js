@@ -35,5 +35,5 @@ export default app;
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT || 3000);
-  app.listen(port, () => console.log(`New Year 2027 site listening on port ${port}`));
+  app.listen(port, () => console.log(`New Year 2028 site listening on port ${port}`));
 }
