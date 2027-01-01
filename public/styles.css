@@ -17,7 +17,7 @@ body {
   margin: 0;
   min-width: 320px;
   overflow-x: hidden;
-  background: var(--ink);
+  background: transparent;
   color: var(--cream);
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
@@ -26,6 +26,74 @@ button, input, textarea, select { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; text-decoration: none; }
 button { color: inherit; }
+.racing-wallpaper {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 72% 54%, rgba(39, 57, 85, .24), transparent 48%),
+    radial-gradient(ellipse at 20% 32%, rgba(120, 81, 39, .12), transparent 42%),
+    #080b12;
+}
+.racing-wallpaper:before, .racing-wallpaper:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.racing-wallpaper:before {
+  opacity: .14;
+  background: repeating-linear-gradient(115deg, transparent 0 115px, rgba(244,221,162,.13) 116px, transparent 118px 230px);
+  mask-image: linear-gradient(180deg, transparent 5%, black 56%, transparent 92%);
+  animation: light-drift 18s linear infinite;
+}
+.racing-wallpaper:after {
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(8,11,18,.08) 0%, rgba(8,11,18,.14) 60%, rgba(8,11,18,.72) 100%);
+}
+.racing-road {
+  position: absolute;
+  left: -15%;
+  bottom: -38vh;
+  width: 130%;
+  height: 70vh;
+  transform: perspective(420px) rotateX(48deg);
+  transform-origin: center top;
+  opacity: .42;
+  background:
+    linear-gradient(90deg, transparent 49.7%, rgba(244,221,162,.65) 49.9% 50.1%, transparent 50.3%),
+    repeating-linear-gradient(90deg, transparent 0 16%, rgba(244,221,162,.46) 16.15% 16.35%, transparent 16.5% 33%),
+    linear-gradient(180deg, rgba(31,39,53,.1), rgba(18,24,34,.86));
+  background-size: 100% 100%, 100% 76px, 100% 100%;
+  background-position: center, center 0, center;
+  mask-image: linear-gradient(180deg, transparent, black 42%, black);
+  animation: road-rush 1.25s linear infinite;
+}
+.racing-streaks {
+  position: absolute;
+  top: 18%;
+  left: -40%;
+  width: 180%;
+  height: 56%;
+  opacity: .32;
+  background: repeating-linear-gradient(176deg, transparent 0 34px, rgba(117,174,207,.48) 35px, transparent 37px 86px);
+  mask-image: linear-gradient(90deg, transparent, black 30%, black 75%, transparent);
+  animation: streak-rush 2.8s linear infinite;
+}
+.racing-car {
+  position: absolute;
+  z-index: 1;
+  bottom: 12vh;
+  left: -36vw;
+  width: clamp(250px, 38vw, 520px);
+  height: auto;
+  opacity: .35;
+  filter: drop-shadow(0 0 18px rgba(223,189,114,.34));
+  animation: car-drive 24s linear infinite;
+  will-change: transform;
+}
 .sky, .fireworks-canvas {
   position: fixed;
   inset: 0;
@@ -33,7 +101,7 @@ button { color: inherit; }
   height: 100vh;
   pointer-events: none;
 }
-.sky { z-index: -1; opacity: .6; }
+.sky { z-index: 1; opacity: .6; }
 .fireworks-canvas { z-index: 3; }
 
 .topbar {
@@ -88,7 +156,7 @@ button { color: inherit; }
   text-align: center;
   background:
     radial-gradient(circle at 50% 38%, rgba(123,91,49,.22), transparent 28%),
-    linear-gradient(180deg, rgba(8,11,18,.12), var(--ink) 100%);
+    linear-gradient(180deg, rgba(8,11,18,.08), rgba(8,11,18,.38) 78%, rgba(8,11,18,.55));
 }
 .hero-grid {
   position: absolute;
@@ -380,12 +448,25 @@ h2 em { color: var(--gold-light); font-weight: 400; }
   background: #070910;
   text-align: center;
 }
+main { position: relative; z-index: 2; }
+.footer { position: relative; z-index: 2; }
 .footer p { margin: 12px 0 20px; color: var(--gold); font: italic 17px var(--serif); }
 .footer-year { color: #66646c; font-size: 7px; letter-spacing: .2em; }
 
 @keyframes rise-in { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes card-arrive { from { opacity: 0; transform: translateY(16px) rotateX(4deg); } to { opacity: 1; transform: translateY(0); } }
 @keyframes orbit-turn { to { transform: translate(-50%, -50%) rotate(360deg); } }
+@keyframes light-drift { to { background-position: 230px 0; } }
+@keyframes road-rush { to { background-position: center, center 76px, center; } }
+@keyframes streak-rush { to { transform: translateX(28%); } }
+@keyframes car-drive {
+  0% { transform: translateX(0) translateY(3px); }
+  12% { transform: translateX(20vw) translateY(-2px); }
+  24% { transform: translateX(40vw) translateY(2px); }
+  36% { transform: translateX(60vw) translateY(-1px); }
+  48% { transform: translateX(80vw) translateY(2px); }
+  60%, 100% { transform: translateX(140vw) translateY(0); }
+}
 
 @media (max-width: 760px) {
   .topbar { height: 66px; padding: 0 4vw; }
@@ -399,6 +480,8 @@ h2 em { color: var(--gold-light); font-weight: 400; }
   h1 { font-size: clamp(70px, 19vw, 100px); }
   .hero-orbit { width: 82vw; }
   .orbit-two { width: 108vw; }
+  .racing-car { bottom: 8vh; width: 48vw; opacity: .24; }
+  .racing-road { bottom: -43vh; height: 65vh; }
   .hero-index { display: none; }
   .section-wrap { width: min(600px, 88vw); }
   .moments, .wish-section { padding: 105px 0; }
@@ -416,6 +499,8 @@ h2 em { color: var(--gold-light); font-weight: 400; }
   .topbar nav a:not(.nav-cta) { display: none; }
   .topbar .nav-cta { border: 0; padding: 0; }
   .hero { min-height: 740px; }
+  .racing-car { bottom: 6vh; width: 65vw; opacity: .2; }
+  .racing-streaks { opacity: .2; }
   .hero-grid { background-size: 55px 55px; }
   .hero-copy { font-size: 13px; }
   .hero-actions { flex-direction: column; align-items: center; }
@@ -437,4 +522,5 @@ h2 em { color: var(--gold-light); font-weight: 400; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .racing-wallpaper:before, .racing-road, .racing-streaks, .racing-car { animation: none; }
 }

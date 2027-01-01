@@ -10,6 +10,34 @@
     <script src="app.js" defer></script>
   </head>
   <body>
+    <div class="racing-wallpaper" aria-hidden="true">
+      <div class="racing-road"></div>
+      <div class="racing-streaks"></div>
+      <svg class="racing-car" viewBox="0 0 520 190" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="car-paint" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#f3dda1"/>
+            <stop offset=".48" stop-color="#b98b43"/>
+            <stop offset="1" stop-color="#42331e"/>
+          </linearGradient>
+          <linearGradient id="car-glass" x1="0" y1="0" x2="0" y2="1">
+            <stop stop-color="#a4bbca" stop-opacity=".8"/>
+            <stop offset="1" stop-color="#152331"/>
+          </linearGradient>
+        </defs>
+        <path d="m32 126 15-33 84-12 65-51q12-9 29-9h110q18 0 32 13l54 51 67 14 17 27-13 27h-35a39 39 0 0 0-77 0H151a39 39 0 0 0-77 0H43z" fill="url(#car-paint)" stroke="#ffe5a5" stroke-opacity=".62" stroke-width="3"/>
+        <path d="m151 78 54-41q9-7 21-7h50v48zm137-48h44q13 0 24 10l40 38H288z" fill="url(#car-glass)" stroke="#f4dda2" stroke-opacity=".42" stroke-width="2"/>
+        <path d="M47 103h34m360-8 33 8M114 119h275" fill="none" stroke="#f7e6bc" stroke-opacity=".78" stroke-width="4"/>
+        <path d="M224 118h72l-14 9h-73z" fill="#11141b" opacity=".8"/>
+        <circle cx="113" cy="132" r="28" fill="#090c12" stroke="#b89a5d" stroke-width="5"/>
+        <circle cx="113" cy="132" r="12" fill="#77716a" stroke="#e6d4a7" stroke-width="3"/>
+        <circle cx="416" cy="132" r="28" fill="#090c12" stroke="#b89a5d" stroke-width="5"/>
+        <circle cx="416" cy="132" r="12" fill="#77716a" stroke="#e6d4a7" stroke-width="3"/>
+        <path d="M38 111h23m414 0h21" stroke="#fff2cc" stroke-linecap="round" stroke-width="7"/>
+        <path d="M44 137h28m374 0h29" stroke="#ff5a48" stroke-linecap="round" stroke-width="6"/>
+        <path d="M134 157h261" stroke="#e8c879" stroke-opacity=".5" stroke-width="3"/>
+      </svg>
+    </div>
     <canvas class="sky" aria-hidden="true"></canvas>
     <canvas class="fireworks-canvas" aria-hidden="true"></canvas>
     <header class="topbar">
